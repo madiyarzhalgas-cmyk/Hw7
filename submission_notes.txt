@@ -1,0 +1,15 @@
+Submission Notes
+
+I kept the original gray style of the portfolio.
+I added "Use Figma or other tool" as a design skill and as a design project category.
+The JavaScript interactivity is still included:
+- Theme toggle
+- Live character counter
+- Project filter
+- Active navigation highlight
+- Form validation
+- console.log checkpoints
+- console.table for project data
+
+The debugger statement is included as a commented line in script.js:
+debugger; // Uncomment this line during the DevTools demonstration, then comment it again.

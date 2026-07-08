@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madiyar's Portfolio</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript file for Lab 7 -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#hero">Madiyar's Portfolio</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto gap-md-2">
+                        <li class="nav-item"><a class="nav-link active" href="#hero">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#knowledge">Knowledge</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Web Design</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contacts</a></li>
+                    </ul>
+
+                    <button id="theme-toggle" type="button" class="btn btn-outline-light btn-sm ms-md-3 mt-2 mt-md-0">
+                        Dark Mode
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4 bg-white p-4 rounded main-box">
+
+        <section id="hero" class="py-4">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-md-7">
+                    <h1 class="mb-3">Madiyar's Portfolio</h1>
+                    <h2>About Me</h2>
+                    <h3>Hello!</h3>
+                    <p>
+                        My name is <strong>Madiyar</strong>. I am a student and this is my personal portfolio website.
+                    </p>
+                    <p>
+                        This portfolio shows my knowledge and my web design skills with HTML, CSS, Bootstrap and JavaScript.
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-5 text-center">
+                    <img src="Madiyar.jpg" alt="My photo" class="img-fluid hero-photo">
+                </div>
+            </div>
+        </section>
+
+        <section id="knowledge" class="py-4">
+            <h2>My Knowledge</h2>
+
+            <div class="box mt-3">
+                <h3>Programming Basics</h3>
+                <ul class="mb-0">
+                    <li>Basic knowledge of Java</li>
+                    <li>Basic knowledge of Python</li>
+                    <li>Basic knowledge of JavaScript</li>
+                    <li>Use Figma or other tool for website design references</li>
+                </ul>
+            </div>
+
+            <p>
+                I am learning programming and improving my skills step by step.
+                I want to understand how websites and programs work.
+            </p>
+        </section>
+
+        <section id="skills" class="py-4">
+            <h2>My Web Design Skills</h2>
+
+            <p>
+                I can create simple and clean web pages. I can organize content, style elements and make a website responsive for different screen sizes.
+            </p>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mt-2">
+                <div class="col">
+                    <div class="box skill-box h-100">
+                        <h3 class="h5">HTML Structure</h3>
+                        <p class="mb-0">I can create sections, headings, paragraphs, lists, links and images.</p>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="box skill-box h-100">
+                        <h3 class="h5">CSS Styling</h3>
+                        <p class="mb-0">I can change colors, spacing, borders, backgrounds and text styles.</p>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="box skill-box h-100">
+                        <h3 class="h5">Bootstrap</h3>
+                        <p class="mb-0">I can use Bootstrap containers, rows, columns, navbar, cards and forms.</p>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="box skill-box h-100">
+                        <h3 class="h5">Responsive Design</h3>
+                        <p class="mb-0">I can make layouts work on phones, tablets and desktop screens.</p>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="box skill-box h-100">
+                        <h3 class="h5">Flexbox</h3>
+                        <p class="mb-0">I can align links and content neatly using flex utilities.</p>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="box skill-box h-100">
+                        <h3 class="h5">Forms</h3>
+                        <p class="mb-0">I can create a simple contact form with labels, inputs and a button.</p>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="box skill-box h-100">
+                        <h3 class="h5">Figma / Design Tools</h3>
+                        <p class="mb-0">I can use Figma or other tool as a reference for layout, colors and page structure.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-4">
+            <h2>Projects</h2>
+            <p>
+                Use the buttons to filter my portfolio projects by category.
+            </p>
+
+            <div class="d-flex flex-wrap gap-2 mb-3" aria-label="Project filters">
+                <button type="button" class="btn btn-outline-dark filter-btn active" data-category="all">All</button>
+                <button type="button" class="btn btn-outline-dark filter-btn" data-category="html">HTML</button>
+                <button type="button" class="btn btn-outline-dark filter-btn" data-category="css">CSS</button>
+                <button type="button" class="btn btn-outline-dark filter-btn" data-category="bootstrap">Bootstrap</button>
+                <button type="button" class="btn btn-outline-dark filter-btn" data-category="design">Design Tools</button>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 project-grid">
+                <div class="col project-card" data-category="html">
+                    <article class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Portfolio Structure</h3>
+                            <p class="card-text">A simple personal portfolio built with semantic HTML sections.</p>
+                            <span class="badge text-bg-secondary">HTML</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col project-card" data-category="css">
+                    <article class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Custom Website Styling</h3>
+                            <p class="card-text">Clean colors, spacing, borders and hover effects written in CSS.</p>
+                            <span class="badge text-bg-secondary">CSS</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col project-card" data-category="bootstrap">
+                    <article class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Responsive Bootstrap Layout</h3>
+                            <p class="card-text">A responsive layout using Bootstrap containers, rows, columns and navbar.</p>
+                            <span class="badge text-bg-secondary">Bootstrap</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col project-card" data-category="design">
+                    <article class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Design Reference</h3>
+                            <p class="card-text">A website layout planned with Figma or another design tool before coding.</p>
+                            <span class="badge text-bg-secondary">Design</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-4">
+            <h2>Contacts</h2>
+
+            <p>
+                Phone:
+                <a href="tel:+77084321979">+7 708 432 19 79</a>
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:madiyar.zhalgas@narxoz.kz">madiyar.zhalgas@narxoz.kz</a>
+            </p>
+
+            <div class="row justify-content-center mt-4">
+                <div class="col-12 col-md-8 col-lg-6">
+                    <form id="contact-form" novalidate>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Your email</label>
+                            <input type="email" id="email" class="form-control" placeholder="example@mail.com" required>
+                            <div class="invalid-feedback">Please enter a valid email address.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" rows="5" maxlength="1000" class="form-control" placeholder="Write your message here" required></textarea>
+                            <div class="d-flex justify-content-between mt-1">
+                                <div class="invalid-feedback">Please write a message.</div>
+                                <small id="char-counter" class="ms-auto">0/1000</small>
+                            </div>
+                        </div>
+
+                        <p id="form-status" class="small mb-3" aria-live="polite"></p>
+
+                        <button type="submit" class="btn btn-dark w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <p class="mb-0">&copy; 2026 Madiyar's Portfolio</p>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

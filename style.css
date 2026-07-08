@@ -1,0 +1,138 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+    line-height: 1.6;
+}
+
+.main-box {
+    box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+h1,
+h2,
+h3 {
+    color: #333;
+}
+
+h2 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.3rem;
+    margin-bottom: 1rem;
+}
+
+.navbar-brand,
+.nav-link {
+    min-height: 2.75rem;
+    display: flex;
+    align-items: center;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffffff !important;
+    background-color: #444;
+    border-radius: 0.3rem;
+}
+
+.box {
+    background-color: #f7f7f7;
+    padding: 1rem;
+    border-left: 0.25rem solid #444;
+    border-radius: 0.3rem;
+}
+
+.hero-photo {
+    width: 15.6rem;
+    height: 15.6rem;
+    object-fit: cover;
+    border-radius: 0.6rem;
+}
+
+.skill-box {
+    min-height: 100%;
+}
+
+.project-card .card {
+    border-left: 0.25rem solid #444;
+    box-shadow: 0 0.13rem 0.5rem rgb(0 0 0 / 10%);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card .card:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 15%);
+}
+
+#char-counter {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+#form-status {
+    min-height: 1.25rem;
+}
+
+a {
+    color: #0066cc;
+}
+
+a:hover {
+    color: #004080;
+    text-decoration: none;
+}
+
+.btn-dark:hover {
+    background-color: #0066cc;
+    border-color: #0066cc;
+}
+
+body.dark-mode {
+    background-color: #1a1a2e;
+    color: #eeeeee;
+}
+
+body.dark-mode .main-box {
+    background-color: #25253a !important;
+    color: #eeeeee;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: #ffffff;
+}
+
+body.dark-mode .box,
+body.dark-mode .card {
+    background-color: #30304a;
+    color: #eeeeee;
+    border-color: #6ea8fe;
+}
+
+body.dark-mode h2 {
+    border-bottom-color: #555577;
+}
+
+body.dark-mode #char-counter {
+    color: #d1d5db;
+}
+
+body.dark-mode a {
+    color: #8ab4ff;
+}
+
+body.dark-mode .btn-outline-dark {
+    color: #eeeeee;
+    border-color: #eeeeee;
+}
+
+body.dark-mode .btn-outline-dark:hover,
+body.dark-mode .btn-outline-dark.active {
+    color: #1a1a2e;
+    background-color: #eeeeee;
+}
